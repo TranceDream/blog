@@ -2,7 +2,7 @@
 type: note
 description: ""
 publishedAt: "2026-11-20T17:09:01+08:00"
-tags: [日常]
+tags: []
 draft: false
 toc: false
 ---
